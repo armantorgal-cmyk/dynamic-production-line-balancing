@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/analyticspanel.tsx","./src/components/factoryscene3d.tsx","./src/components/plcmonitorpanel.tsx","./src/sim/engine.test.ts","./src/sim/engine.ts","./src/sim/plc.ts","./src/sim/types.ts","./src/utils/exporters.ts"],"version":"5.9.3"}
