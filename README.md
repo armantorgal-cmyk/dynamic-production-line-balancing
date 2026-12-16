@@ -58,3 +58,10 @@ npm test
 npm run dev
 ```
 Open `http://localhost:5173` in your browser.
+
+
+## Native NVIDIA Isaac Sim project
+
+[Download Experiment10_Isaac_Sim_Project.zip](./Experiment10_Isaac_Sim_Project.zip). Extract the archive, open the `isaac-sim` folder, and run `Launch_Experiment10.bat` on Windows with Isaac Sim 6.0 installed. Set `ISAAC_SIM_ROOT` if Isaac Sim is installed somewhere other than `C:/workspace/isaac-sim-6.0.0`.
+
+The archive contains the editable OpenUSD scene, Python PLC controller, experiment data and tests, lab report, screenshots, and a video recorded in Isaac Sim.
